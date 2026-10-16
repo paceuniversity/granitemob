@@ -21,6 +21,10 @@ Christelle will add some pics of buses from niteroi
   
 ## Architecture
 
+## Prompt samples
+
+Organized by categories
+
 ## Results
 
 ## Folder organization
