@@ -33,7 +33,7 @@ The emergence of urban foundation models and small language models (SLM) provide
 The system architecture consists of our combined datasets, a machine learning layer, a knowledge base, and a user interace connected to the RAG and models. When integrated together, the data can be preprocessed and features can be engineered (ie. distance from Universities). Then we trained our machine learning models with that data, sending information from our models to the interface as long as insights from our RAG layer. 
 
 <figure>
-  <img src="image.png" alt="System Architecture">
+  <img src="assets\system_architecture.png" alt="System Architecture">
   <figcaption>The data is combined and preprocessed, before going through the analytics and machine learning layer, then displaying outputs through the interface. </figcaption>
 </figure>
 
@@ -43,7 +43,14 @@ The system architecture consists of our combined datasets, a machine learning la
 
 ## Prompt samples
 
-Organized by categories
+Forecasting (with route, day of week, and time selected)
+- What is the demand of this route?
+
+Classification (with route, day of week, and time selected)
+- What is the frequency of this route at the given time?
+
+Social Connection (with student pass and universities selected)
+- How accessible is this route to students going to universities?
 
 ## Results
 

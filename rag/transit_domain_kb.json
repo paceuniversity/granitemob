@@ -1,0 +1,26 @@
+[
+    {
+        "document_id": "transit_fundamentals_01",
+        "doc_type": "transit_domain",
+        "source": "Transit Capacity and Quality of Service Manual",
+        "content": "Headway is the time interval between transit vehicles moving in the same direction on a particular route. Frequency is the number of transit vehicles operating over a specific time period, typically an hour. Passenger demand does not directly dictate frequency; city service mandates and vehicle availability heavily influence frequency classifications."
+    },
+    {
+        "document_id": "niteroi_fare_rules_01",
+        "doc_type": "transit_domain",
+        "source": "Niterói Municipal Fare Regulations",
+        "content": "The base cash fare for Niterói municipal buses is R$ 5.60. However, the Bilhete Único Niterói (BUN) smartcard offers a subsidized fare of R$ 4.45. This benefit allows passengers to make up to two integrations per day, seamlessly connecting between municipal buses or the Barcas."
+    },
+    {
+        "document_id": "niteroi_topography_01",
+        "doc_type": "transit_domain",
+        "source": "Nittrans Operational Bulletins",
+        "content": "Niterói's topography heavily influences vehicle allocation. The steep elevations in Pendotiba and the narrow coastal roads in the Região Oceânica restrict the deployment of high-capacity articulated (double-length) buses, forcing these routes to rely on higher frequency deployments of standard vehicles to meet peak demand."
+    },
+    {
+        "document_id": "niteroi_system_overview_01",
+        "doc_type": "transit_domain",
+        "source": "Niterói Transit Architecture Guide",
+        "content": "Niterói's bus network is operated by private consortiums (TransNit and Transoceânico) represented by Setrerj, with most routes converging at the Terminal Rodoviário João Goulart. For high-capacity corridors like the TransOceânica, Niterói utilizes a BHLS (Bus with High Level of Service) system. Unlike standard BRT, Niterói's BHLS uses low-floor vehicles in exclusive lanes to speed up boarding and improve accessibility."
+    }
+]
