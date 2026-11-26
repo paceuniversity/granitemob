@@ -35,9 +35,9 @@ def load_knowledge_base():
     # Load the embedding model
     embedder = SentenceTransformer('all-MiniLM-L6-v2')
     # Load the FAISS search index
-    index = faiss.read_index("rag/knowledge_base.index")
+    index = faiss.read_index("application/rag/knowledge_base.index")
     # Load the text metadata
-    with open("rag/knowledge_base_meta.pkl", "rb") as f:
+    with open("application/rag/knowledge_base_meta.pkl", "rb") as f:
         meta = pickle.load(f)
     return embedder, index, meta
 
@@ -46,11 +46,11 @@ embedder, kb_index, kb_meta = load_knowledge_base()
 # Model Setup
 @st.cache_resource
 def load_frequency_classifier():
-    return joblib.load("models/best_frequency_classifier.joblib")
+    return joblib.load("application/models/best_frequency_classifier.joblib")
 
 @st.cache_resource
 def load_tft_model():
-    checkpoint_path = "models/niteroi_tft_manual_save.ckpt"
+    checkpoint_path = "application/models/niteroi_tft_manual_save.ckpt"
     tft = TemporalFusionTransformer.load_from_checkpoint(checkpoint_path)
     tft.eval()
     return tft
@@ -79,7 +79,7 @@ tokenizer, model = load_granite()
 
 @st.cache_data
 def load_local_data():
-    return pd.read_csv("data/master_df.csv")
+    return pd.read_csv("application/data/master_df.csv")
 
 @st.cache_data
 def get_all_routes():

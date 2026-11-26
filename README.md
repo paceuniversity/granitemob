@@ -1,15 +1,11 @@
-# GraniteMob: An AI Framework for Mobility Intelligence
-
-// Need to be nicely organized. Add some emoji for fun. Example of a good github is https://github.com/lprm-ufes/Netmob2026
-
-// All files need to have good names even the images, papers etc. 
+# GraniteMob: An AI Framework for Mobility Intelligence 🚌
 
 This work was realized for the Netmob 2026 challenge. Netmob is the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems. In the 2026 challange, participants were invited to explore datasets that provided a comprehensive view of the urban mobility ecosystem in the city of Niterói and contribute original findings on topics such as real time vehicle tracking, bus stop arriving prediction, social-aware trip analysis, and more.
 
-small logo of netmob
+![NetMob 2026](application/assets/netmob.png)
 
 
-## Overview
+## Overview 
 
 GraniteMob is a lightweight Artificial Intelligence (AI), multi-model framework that generates context aware, grounded explanations and decision-support insights for urban transportation planning in the city of Niterói. Built using Streamlit, our platform employs a time-series transformer for route-level passenger demand forecasting, a machine learning classifier for service frequency detection, and a Retrieval-Augmented Generation (RAG) layer that collaborates with the IBM Granite Small Language Model (SLM) to proivde insights that city planners could use to monitor bus traffic.
 
@@ -54,21 +50,104 @@ Social Connection (with student pass and universities selected)
 
 ## Results
 
+The results indicate that combining predictive outputs with route-level and transportation context can move beyond standalone forecasting toward interpretable mobility intelligence. Through our GraniteMob project, it was possible to create an interactable user-interface that allows for explainable insights for frequency and demand of different routes.
+
+
 ## Folder organization
 
-// Need to organize and rename the files for now it is not organized and the names can be improved
-// The code will be added at the end
+```Organization
+granitemob/
+├── .gitignore
+├── README.md
+└── application/
+    ├── assets/
+    │   ├── netmob.png
+    │   ├── poster.png
+    │   └── system_architecture.png
+    ├── models/
+    │   ├── best_frequency_classifier.joblib
+    │   └── niteroi_tft_manual_save.ckpt
+    ├── notebooks/
+    |   ├── Cross_Dataset_TicketMob.ipynb 
+    │   └── Operational_Data_Headway_and_Frequency_Analysis_Classification.ipynb
+    ├── rag/
+    │   ├── build_index.py
+    │   ├── knowledge_base.index
+    │   ├── knowledge_base_meta.pkl
+    │   ├── niteroi_knowledge_base.json
+    │   ├── PMUS_Niteroi_Report.pdf
+    │   ├── route_profiles_kb.json
+    │   ├── transit_domain_kb.json
+    │   └── translate_pmus_source.py
+    └── app.py
+```
 
 ## Artifacts
 
 * online deployment (with a password for internal use) - I asked Anel to look into this as she already deployed our model on azure
-* video of granitemob (integrate inline and not to big) - link to video in Youtube for paceailab such that it will not disappear
-* link to the paper - Link to pdf in Google Drive
-* poster as a picture 
+<a href="https://youtu.be/ZteaP-bNqTs" target="_blank">
+  <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="320">
+</a>
+* link to the paper: [- Link to pdf in Google Drive](file:///C:/Users/victo/Downloads/GraniteMob_Research_Paper.pdf)
+* poster as a picture: ![GraniteMob Poster](application/assets/poster.png)
 
 ## Research team
 
+Jaiden Roman, Amir Abdullozoda, Dr. Christelle Scharff, and Dr. Krishna Bathula
+
+
 ## Credit
+
+We thank IBM for providing us with GPU through Heidi AI, and Seidenberg Summer Undergraduate Research Initiative and CRA UR2PHD program for their financial and structural support of this research. 
+
 
 ## References
 
+1. P. Bhandari, A. Anastasopoulos, and D. Pfoser, “Urban mobility assessment using llms,” (2024).
+2. W. Zhang, J. Han, Z. Xu, et al., “Urban foundation models: A survey,”
+in Proceedings of the 30th ACM SIGKDD Conference on Knowledge
+Discovery and Data Mining, (Association for Computing Machinery,
+New York, NY, USA, 2024), KDD ’24, p. 6633–6643.
+3. C. Zhao, X. Dai, Y. Lv, et al., “Foundation models for transportation
+intelligence: Its convergence in transverse,” IEEE Intell. Syst. 37, 77
+(2023).
+4. R. Teeuwen and J. Gil, “Estimating traffic flows from vehicle trajectories
+based on sparse mobile phone geolocation data,” NetMob Book Abstr.
+pp. 129–130 (2025).
+5. T. LaRock, C. Zhang, and J. Hackl, “Higher-order network analysis of
+human mobility data,” (2026).
+6. M. Colomb, “Generation of Realistic Geolocated Agendas in a Digital
+Twin using GPS-based Mobility Dataset,” in NetMob 2025 - 9th edition
+of NetMob, (INRIA, Paris, France, 2025).
+7. Y. Liao, R. H. M. Pereira, J. Gil, et al., “Space-time accessibility supports
+participation in after-work leisure activities,” (2026).
+8. Y. Ou, “Ai for real-time bus travel time prediction in traffic congestion
+management,” in Humanity Driven AI: Productivity, Well-being, Sustainability and Partnership, (Springer, 2021), pp. 63–84.
+9. R. Cousin and T.-M.-T. Nguyen, “Machine Learning-Based Netmob25
+Mobility Model for Network Simulators,” in NetMob 2025 Data Challenge, (INRIA, Paris, France, 2025).
+10. J. Feng, Y. Li, C. Zhang, et al., “Deepmove: Predicting human mobility
+with attentional recurrent networks,” in Proceedings of the 2018 World
+Wide Web Conference, (International World Wide Web Conferences
+Steering Committee, Republic and Canton of Geneva, CHE, 2018),
+WWW ’18, p. 1459–1468.
+11. S. Liyanage, R. Abduljabbar, H. Dia, and P.-W. Tsai, “Ai-based neural
+network models for bus passenger demand forecasting using smart
+card data,” J. Urban Manag. 11, 365 (2022).
+12. M. Yan, B. Xie, and G. Xu, “Identifying spatial–temporal characteristics
+and significant factors of bus bunching based on an ega and dt model,”
+Appl. Sci. 12, 11778 (2022).
+13. Z. Gong, B. Du, Z. Liu, et al., “Sd-seq2seq: a deep learning model
+for bus bunching prediction based on smart card data,” in 2020 29th
+International Conference on Computer Communications and Networks
+(ICCCN), (IEEE, 2020), pp. 1–9.
+14. B. Wang, W. Li, and Z. H. Khattak, “Anomaly detection in connected and
+autonomous vehicle trajectories using lstm autoencoder and gaussian
+mixture model,” Electronics 13, 1251 (2024).
+15. F. Wang, Z. Zhang, X. Zhang, et al., “A comprehensive survey of small
+language models in the era of large language models: Techniques, enhancements, applications, collaboration with llms, and trustworthiness,”
+ACM Trans. on Intell. Syst. Technol. 16, 1 (2025).
+16. F. Domingos, H. T. Marques-Neto, B. Pereira, et al., “The netmob26
+dataset: A high-resolution multi-source view of public bus mobility in
+niterói,” (2026).
+17. I. Granite Team, “Granite 3.0 language models,” URL: https://github.
+com/ibm-granite/granite-3.0-language-models (2024).

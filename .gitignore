@@ -224,3 +224,6 @@ data/
 
 # Lightning Logs
 lightning_logs/
+
+# Requirements
+requirements.txt
