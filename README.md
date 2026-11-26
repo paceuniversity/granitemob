@@ -2,7 +2,7 @@
 
 This work was realized for the Netmob 2026 challenge. Netmob is the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems. In the 2026 challange, participants were invited to explore datasets that provided a comprehensive view of the urban mobility ecosystem in the city of Niterói and contribute original findings on topics such as real time vehicle tracking, bus stop arriving prediction, social-aware trip analysis, and more.
 
-![NetMob 2026](application/assets/netmob.png)
+<img src="application/assets/netmob.png" alt="NetMob 2026" width="500">
 
 
 ## Overview 
@@ -29,7 +29,7 @@ The emergence of urban foundation models and small language models (SLM) provide
 The system architecture consists of our combined datasets, a machine learning layer, a knowledge base, and a user interace connected to the RAG and models. When integrated together, the data can be preprocessed and features can be engineered (ie. distance from Universities). Then we trained our machine learning models with that data, sending information from our models to the interface as long as insights from our RAG layer. 
 
 <figure>
-  <img src="assets\system_architecture.png" alt="System Architecture">
+  <img src="application\assets\system_architecture.png" alt="System Architecture">
   <figcaption>The data is combined and preprocessed, before going through the analytics and machine learning layer, then displaying outputs through the interface. </figcaption>
 </figure>
 
@@ -84,13 +84,18 @@ granitemob/
 
 ## Artifacts
 
-* online deployment (with a password for internal use) - I asked Anel to look into this as she already deployed our model on azure
+- online deployment (with a password for internal use) - I asked Anel to look into this as she already deployed our model on azure
+- **Research Paper:** [GraniteMob Research Paper (PDF)](YOUR_GOOGLE_DRIVE_OR_PAPER_LINK_HERE)
+
+### Demo Video
+
 <a href="https://youtu.be/ZteaP-bNqTs" target="_blank">
   <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="320">
 </a>
-* link to the paper: [- Link to pdf in Google Drive](file:///C:/Users/victo/Downloads/GraniteMob_Research_Paper.pdf)
-* poster as a picture: ![GraniteMob Poster](application/assets/poster.png)
 
+### Research Poster
+
+![GraniteMob Poster](application/assets/poster.png)
 ## Research team
 
 Jaiden Roman, Amir Abdullozoda, Dr. Christelle Scharff, and Dr. Krishna Bathula
