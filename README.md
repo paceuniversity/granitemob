@@ -84,7 +84,7 @@ granitemob/
 
 ## Artifacts
 
-- online deployment (with a password for internal use) - I asked Anel to look into this as she already deployed our model on azure
+- **Online Deployment:** https://huggingface.co/spaces/paceunivai/granitemob
 - **Research Paper:** [GraniteMob Research Paper (PDF)](https://drive.google.com/file/d/1rgMfEsC2nfzL-cOueK6Mkv1huF57AoN1/view?usp=sharing)
 
 ### Demo Video
@@ -98,7 +98,9 @@ granitemob/
 ![GraniteMob Poster](application/assets/poster.png)
 ## Research team
 
-Jaiden Roman, Amir Abdullozoda, Dr. Christelle Scharff, and Dr. Krishna Bathula
+Dr. Christelle Scharff, Amir Abdullozoda, Jaiden Roman, and Dr. Krishna Bathula
+<img width="1280" height="1168" alt="image" src="https://github.com/user-attachments/assets/af029a61-f89d-4e54-ac40-0654d9236590" />
+
 
 
 ## Credit
