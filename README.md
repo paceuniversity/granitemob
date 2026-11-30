@@ -9,6 +9,7 @@ This work was realized for the Netmob 2026 challenge. Netmob is the primary conf
 
 GraniteMob is a lightweight Artificial Intelligence (AI), multi-model framework that generates context aware, grounded explanations and decision-support insights for urban transportation planning in the city of Niterói. Built using Streamlit, our platform employs a time-series transformer for route-level passenger demand forecasting, a machine learning classifier for service frequency detection, and a Retrieval-Augmented Generation (RAG) layer that collaborates with the IBM Granite Small Language Model (SLM) to proivde insights that city planners could use to monitor bus traffic.
 
+
 ## Research questions
 
 The emergence of urban foundation models and small language models (SLM) provides new opportunities to combine predictive analytics with natural language reasoning, enabling more explainable and interactive mobility analysis.
@@ -23,6 +24,7 @@ The emergence of urban foundation models and small language models (SLM) provide
 - General datasets: Available via the official NetMob 2026 GitHub repository at https://github.com/lprm-ufes/Netmob2026.
 - Mobility Data: Contains real-time GPS telemetry of public buses operating in Niterói, RJ. The data follows the GTFS (General Transit Feed Specification) standard, extended with real-time positional attributes.
 - Ticket Data: Contains passenger transaction records from the public bus system in Niterói, RJ. Each record represents a single boarding event.
+
   
 ## Architecture
 
@@ -37,6 +39,7 @@ The system architecture consists of our combined datasets, a machine learning la
 
 - The Knowledge Base serves as a centralized repository that stores the integrated transportation data together with the outputs of the machine learning models. It provides structured contextual information for the RAG framework rather than functioning as a static database. When a user submits a query, the RAG componenet retrieves the most relevant transportation records, model predictions, and supporting evidence from the knowledge base before passing them to the IBM Granite SLM. The grounding of the retrieved context in results enables Granite to generate evidence-based explanations, recommendations, and planning insights instead of relying solely on its internal knowledge.
 
+
 ## Prompt samples
 
 Forecasting (with route, day of week, and time selected)
@@ -47,6 +50,7 @@ Classification (with route, day of week, and time selected)
 
 Social Connection (with student pass and universities selected)
 - How accessible is this route to students going to universities?
+
 
 ## Results
 
@@ -82,16 +86,19 @@ granitemob/
     └── app.py
 ```
 
+
 ## Artifacts
 
 - **Online Deployment:** https://huggingface.co/spaces/paceunivai/granitemob
 - **Research Paper:** [GraniteMob Research Paper (PDF)](https://drive.google.com/file/d/1rgMfEsC2nfzL-cOueK6Mkv1huF57AoN1/view?usp=sharing)
 
+
 ### Demo Video
 
 <a href="https://youtu.be/ZteaP-bNqTs" target="_blank">
-  <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="320">
+  <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="520">
 </a>
+
 
 ### Research Poster
 
