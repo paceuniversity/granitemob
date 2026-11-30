@@ -94,7 +94,6 @@ granitemob/
 
 
 ### Demo Video
-
 <a href="https://youtu.be/ZteaP-bNqTs" target="_blank">
   <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="520">
 </a>
