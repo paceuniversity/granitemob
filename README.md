@@ -85,7 +85,7 @@ granitemob/
 ## Artifacts
 
 - online deployment (with a password for internal use) - I asked Anel to look into this as she already deployed our model on azure
-- **Research Paper:** [GraniteMob Research Paper (PDF)](YOUR_GOOGLE_DRIVE_OR_PAPER_LINK_HERE)
+- **Research Paper:** [GraniteMob Research Paper (PDF)](https://drive.google.com/file/d/1rgMfEsC2nfzL-cOueK6Mkv1huF57AoN1/view?usp=sharing)
 
 ### Demo Video
 
