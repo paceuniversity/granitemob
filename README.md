@@ -98,9 +98,14 @@ granitemob/
 ![GraniteMob Poster](application/assets/poster.png)
 ## Research team
 
-Dr. Christelle Scharff, Amir Abdullozoda, Jaiden Roman, and Dr. Krishna Bathula
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/af029a61-f89d-4e54-ac40-0654d9236590" />
-
+<table>
+  <tr>
+    <th> Dr. Christelle Scharff, Amir Abdullozoda, Jaiden Roman, and Dr. Krishna Bathula</th>
+  </tr>
+  <tr>
+    <td><img width="600" alt="image" src="https://github.com/user-attachments/assets/af029a61-f89d-4e54-ac40-0654d9236590" /></td>
+  </tr>
+</table>
 
 
 ## Credit
