@@ -185,7 +185,7 @@ def run_tft_prediction(live_data_df):
 
         predictions = tft_model.predict(live_data_df)
         forecast_array = predictions.flatten().cpu().numpy()
-        pred_value = int(np.round(forecast_array[0]))
+        pred_value = int(np.round(forecast_array[-1]))
         
         predicted_demand = f"Est. {pred_value} passengers"
         
