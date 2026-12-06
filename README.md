@@ -2,12 +2,13 @@
 
 This work was realized for the Netmob 2026 challenge. Netmob is the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems. In the 2026 challange, participants were invited to explore datasets that provided a comprehensive view of the urban mobility ecosystem in the city of Niterói and contribute original findings on topics such as real time vehicle tracking, bus stop arriving prediction, social-aware trip analysis, and more.
 
-![NetMob 2026](application/assets/netmob.png)
+<img src="application/assets/netmob.png" alt="NetMob 2026" width="500">
 
 
 ## Overview 
 
 GraniteMob is a lightweight Artificial Intelligence (AI), multi-model framework that generates context aware, grounded explanations and decision-support insights for urban transportation planning in the city of Niterói. Built using Streamlit, our platform employs a time-series transformer for route-level passenger demand forecasting, a machine learning classifier for service frequency detection, and a Retrieval-Augmented Generation (RAG) layer that collaborates with the IBM Granite Small Language Model (SLM) to proivde insights that city planners could use to monitor bus traffic.
+
 
 ## Research questions
 
@@ -23,19 +24,21 @@ The emergence of urban foundation models and small language models (SLM) provide
 - General datasets: Available via the official NetMob 2026 GitHub repository at https://github.com/lprm-ufes/Netmob2026.
 - Mobility Data: Contains real-time GPS telemetry of public buses operating in Niterói, RJ. The data follows the GTFS (General Transit Feed Specification) standard, extended with real-time positional attributes.
 - Ticket Data: Contains passenger transaction records from the public bus system in Niterói, RJ. Each record represents a single boarding event.
+
   
 ## Architecture
 
 The system architecture consists of our combined datasets, a machine learning layer, a knowledge base, and a user interace connected to the RAG and models. When integrated together, the data can be preprocessed and features can be engineered (ie. distance from Universities). Then we trained our machine learning models with that data, sending information from our models to the interface as long as insights from our RAG layer. 
 
 <figure>
-  <img src="assets\system_architecture.png" alt="System Architecture">
+  <img src="application\assets\system_architecture.png" alt="System Architecture">
   <figcaption>The data is combined and preprocessed, before going through the analytics and machine learning layer, then displaying outputs through the interface. </figcaption>
 </figure>
 
 - The Analytical and ML Model layer predicts a regression problem, passenger demand forecasting, and a classification model for low/high traffic volume with respect to given future time and place. Considering the size and temporal characteristics of the dataset, a time series Transformer is selected for passenger demand forecasting due to its ability to capture longrange temporal dependencies and complex multivariate relationships while maintaining good generalization performance. 
 
 - The Knowledge Base serves as a centralized repository that stores the integrated transportation data together with the outputs of the machine learning models. It provides structured contextual information for the RAG framework rather than functioning as a static database. When a user submits a query, the RAG componenet retrieves the most relevant transportation records, model predictions, and supporting evidence from the knowledge base before passing them to the IBM Granite SLM. The grounding of the retrieved context in results enables Granite to generate evidence-based explanations, recommendations, and planning insights instead of relying solely on its internal knowledge.
+
 
 ## Prompt samples
 
@@ -47,6 +50,7 @@ Classification (with route, day of week, and time selected)
 
 Social Connection (with student pass and universities selected)
 - How accessible is this route to students going to universities?
+
 
 ## Results
 
@@ -82,18 +86,32 @@ granitemob/
     └── app.py
 ```
 
+
 ## Artifacts
 
-* online deployment (with a password for internal use) - I asked Anel to look into this as she already deployed our model on azure
-<a href="https://youtu.be/ZteaP-bNqTs" target="_blank">
-  <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="320">
-</a>
-* link to the paper: [- Link to pdf in Google Drive](file:///C:/Users/victo/Downloads/GraniteMob_Research_Paper.pdf)
-* poster as a picture: ![GraniteMob Poster](application/assets/poster.png)
+- **Online Deployment:** https://huggingface.co/spaces/paceunivai/granitemob
+- **Research Paper:** [GraniteMob Research Paper (PDF)](https://drive.google.com/file/d/1rgMfEsC2nfzL-cOueK6Mkv1huF57AoN1/view?usp=sharing)
 
+
+### Demo Video
+<a href="https://youtu.be/ZteaP-bNqTs" target="_blank">
+  <img src="https://img.youtube.com/vi/ZteaP-bNqTs/hqdefault.jpg" alt="GraniteMob Demo Video" width="520">
+</a>
+
+
+### Research Poster
+
+![GraniteMob Poster](application/assets/poster.png)
 ## Research team
 
-Jaiden Roman, Amir Abdullozoda, Dr. Christelle Scharff, and Dr. Krishna Bathula
+<table>
+  <tr>
+    <th> Dr. Christelle Scharff, Amir Abdullozoda, Jaiden Roman, and Dr. Krishna Bathula</th>
+  </tr>
+  <tr>
+    <td><img width="600" alt="image" src="https://github.com/user-attachments/assets/af029a61-f89d-4e54-ac40-0654d9236590" /></td>
+  </tr>
+</table>
 
 
 ## Credit
