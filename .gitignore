@@ -227,3 +227,6 @@ lightning_logs/
 
 # Requirements
 requirements.txt
+
+# Streamlit
+application/.streamlit/

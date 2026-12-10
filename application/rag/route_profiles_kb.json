@@ -1,11 +1,5 @@
 [
   {
-    "document_id": "026",
-    "doc_type": "profile",
-    "source": "NetMob ticket data",
-    "content": "Route 026: about 35,542 boardings in March 2026, 17.2% student free-pass riders. Fare mix: 49% card, 37% free pass, 14% cash. 11% of boardings are transfers."
-  },
-  {
     "document_id": "15",
     "doc_type": "profile",
     "source": "NetMob ticket data",
@@ -136,12 +130,6 @@
     "doc_type": "profile",
     "source": "NetMob ticket data",
     "content": "Route 41JB: about 63,246 boardings in March 2026, 11.3% student free-pass riders. Fare mix: 58% card, 30% free pass, 13% cash. 11% of boardings are transfers."
-  },
-  {
-    "document_id": "42SL",
-    "doc_type": "profile",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL: about 48,464 boardings in March 2026, 14.9% student free-pass riders. Fare mix: 50% card, 41% free pass, 9% cash. 13% of boardings are transfers."
   },
   {
     "document_id": "42T",
@@ -347,24 +335,7 @@
     "source": "NetMob ticket data",
     "content": "Route 3: about 151 boardings in March 2026, 1.3% student free-pass riders. Fare mix: 40% card, 43% free pass, 17% cash. 0% of boardings are transfers."
   },
-  {
-    "document_id": "026_P2",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 026 during the morning (about 3 AM to 9 AM): about 10,464 boardings, 29% of the route's daily ridership, 15% of them student riders."
-  },
-  {
-    "document_id": "026_P3",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 026 during midday (about 9 AM to 3 PM): about 16,541 boardings, 47% of the route's daily ridership, 21% of them student riders."
-  },
-  {
-    "document_id": "026_P4",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 026 during the afternoon and evening (about 3 PM to 9 PM): about 7,552 boardings, 21% of the route's daily ridership, 12% of them student riders."
-  },
+
   {
     "document_id": "15_P2",
     "doc_type": "time_of_day",
@@ -844,24 +815,6 @@
     "doc_type": "time_of_day",
     "source": "NetMob ticket data",
     "content": "Route 41JB during the afternoon and evening (about 3 PM to 9 PM): about 14,171 boardings, 22% of the route's daily ridership, 6% of them student riders."
-  },
-  {
-    "document_id": "42SL_P2",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL during the morning (about 3 AM to 9 AM): about 28,161 boardings, 58% of the route's daily ridership, 15% of them student riders."
-  },
-  {
-    "document_id": "42SL_P3",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL during midday (about 9 AM to 3 PM): about 15,711 boardings, 32% of the route's daily ridership, 17% of them student riders."
-  },
-  {
-    "document_id": "42SL_P4",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL during the afternoon and evening (about 3 PM to 9 PM): about 4,143 boardings, 9% of the route's daily ridership, 6% of them student riders."
   },
   {
     "document_id": "42T_P2",
@@ -1368,12 +1321,6 @@
     "content": "Route OC3A during the afternoon and evening (about 3 PM to 9 PM): about 913 boardings, 17% of the route's daily ridership, 4% of them student riders."
   },
   {
-    "document_id": "026_P1",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 026 during overnight (about 9 PM to 3 AM): about 985 boardings, 3% of the route's daily ridership, 7% of them student riders."
-  },
-  {
     "document_id": "15_P1",
     "doc_type": "time_of_day",
     "source": "NetMob ticket data",
@@ -1438,12 +1385,6 @@
     "doc_type": "time_of_day",
     "source": "NetMob ticket data",
     "content": "Route 41JB during overnight (about 9 PM to 3 AM): about 2,132 boardings, 3% of the route's daily ridership, 4% of them student riders."
-  },
-  {
-    "document_id": "42SL_P1",
-    "doc_type": "time_of_day",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL during overnight (about 9 PM to 3 AM): about 449 boardings, 1% of the route's daily ridership, 5% of them student riders."
   },
   {
     "document_id": "42T_P1",
@@ -1710,12 +1651,6 @@
     "content": "Route 3 during the afternoon and evening (about 3 PM to 9 PM): about 37 boardings, 25% of the route's daily ridership, 0% of them student riders."
   },
   {
-    "document_id": "026_D3",
-    "doc_type": "day_type",
-    "source": "NetMob ticket data",
-    "content": "Route 026 on Sundays and holidays: about 1,574 total boardings across March 2026."
-  },
-  {
     "document_id": "15_D3",
     "doc_type": "day_type",
     "source": "NetMob ticket data",
@@ -1882,12 +1817,6 @@
     "doc_type": "day_type",
     "source": "NetMob ticket data",
     "content": "Route 41JB on Sundays and holidays: about 3,090 total boardings across March 2026."
-  },
-  {
-    "document_id": "42SL_D3",
-    "doc_type": "day_type",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL on Sundays and holidays: about 698 total boardings across March 2026."
   },
   {
     "document_id": "42T_D3",
@@ -2106,12 +2035,6 @@
     "content": "Route OC3A on Sundays and holidays: about 331 total boardings across March 2026."
   },
   {
-    "document_id": "026_D1",
-    "doc_type": "day_type",
-    "source": "NetMob ticket data",
-    "content": "Route 026 on weekdays: about 31,094 total boardings across March 2026."
-  },
-  {
     "document_id": "15_D1",
     "doc_type": "day_type",
     "source": "NetMob ticket data",
@@ -2212,12 +2135,6 @@
     "doc_type": "day_type",
     "source": "NetMob ticket data",
     "content": "Route 41JB on weekdays: about 55,032 total boardings across March 2026."
-  },
-  {
-    "document_id": "42SL_D1",
-    "doc_type": "day_type",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL on weekdays: about 45,874 total boardings across March 2026."
   },
   {
     "document_id": "42T_D1",
@@ -2448,12 +2365,6 @@
     "content": "Route OC3A on Saturdays: about 541 total boardings across March 2026."
   },
   {
-    "document_id": "026_D2",
-    "doc_type": "day_type",
-    "source": "NetMob ticket data",
-    "content": "Route 026 on Saturdays: about 2,874 total boardings across March 2026."
-  },
-  {
     "document_id": "15_D2",
     "doc_type": "day_type",
     "source": "NetMob ticket data",
@@ -2554,12 +2465,6 @@
     "doc_type": "day_type",
     "source": "NetMob ticket data",
     "content": "Route 41JB on Saturdays: about 5,124 total boardings across March 2026."
-  },
-  {
-    "document_id": "42SL_D2",
-    "doc_type": "day_type",
-    "source": "NetMob ticket data",
-    "content": "Route 42SL on Saturdays: about 1,892 total boardings across March 2026."
   },
   {
     "document_id": "42T_D2",
@@ -2718,18 +2623,6 @@
     "content": "Route 22 accessibility: the nearest hospital is about 20 meters from the route, and the nearest school about 10 meters. Both are within a short walk (under 500 m)."
   },
   {
-    "document_id": "24_ACCESS",
-    "doc_type": "accessibility",
-    "source": "NetMob social + mobility data",
-    "content": "Route 24 accessibility: the nearest hospital is about 20 meters from the route, and the nearest school about 21 meters. Both are within a short walk (under 500 m)."
-  },
-  {
-    "document_id": "26_ACCESS",
-    "doc_type": "accessibility",
-    "source": "NetMob social + mobility data",
-    "content": "Route 26 accessibility: the nearest hospital is about 19 meters from the route, and the nearest school about 5 meters. Both are within a short walk (under 500 m)."
-  },
-  {
     "document_id": "26A_ACCESS",
     "doc_type": "accessibility",
     "source": "NetMob social + mobility data",
@@ -2770,12 +2663,6 @@
     "doc_type": "accessibility",
     "source": "NetMob social + mobility data",
     "content": "Route 34A accessibility: the nearest hospital is about 48 meters from the route, and the nearest school about 16 meters. Both are within a short walk (under 500 m)."
-  },
-  {
-    "document_id": "34B_ACCESS",
-    "doc_type": "accessibility",
-    "source": "NetMob social + mobility data",
-    "content": "Route 34B accessibility: the nearest hospital is about 302 meters from the route, and the nearest school about 16 meters. Both are within a short walk (under 500 m)."
   },
   {
     "document_id": "35_ACCESS",
@@ -2824,12 +2711,6 @@
     "doc_type": "accessibility",
     "source": "NetMob social + mobility data",
     "content": "Route 41JB accessibility: the nearest hospital is about 24 meters from the route, and the nearest school about 3 meters. Both are within a short walk (under 500 m)."
-  },
-  {
-    "document_id": "42S_ACCESS",
-    "doc_type": "accessibility",
-    "source": "NetMob social + mobility data",
-    "content": "Route 42S accessibility: the nearest hospital is about 7 meters from the route, and the nearest school about 5 meters. Both are within a short walk (under 500 m)."
   },
   {
     "document_id": "42T_ACCESS",
@@ -3096,18 +2977,6 @@
     "content": "Route 22 service level: a bus about every 44 minutes (median headway), roughly 1.4 trips per hour, and buses bunch about 5% of the time."
   },
   {
-    "document_id": "24_SERVICE",
-    "doc_type": "service",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 24 service level: a bus about every 38 minutes (median headway), roughly 1.4 trips per hour, and buses bunch about 8% of the time."
-  },
-  {
-    "document_id": "26_SERVICE",
-    "doc_type": "service",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 26 service level: a bus about every 39 minutes (median headway), roughly 1.8 trips per hour, and buses bunch about 9% of the time."
-  },
-  {
     "document_id": "26A_SERVICE",
     "doc_type": "service",
     "source": "NetMob mobility GPS data",
@@ -3142,12 +3011,6 @@
     "doc_type": "service",
     "source": "NetMob mobility GPS data",
     "content": "Route 34A service level: a bus about every 19 minutes (median headway), roughly 3.4 trips per hour, and buses bunch about 15% of the time."
-  },
-  {
-    "document_id": "34B_SERVICE",
-    "doc_type": "service",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 34B service level: a bus about every 34 minutes (median headway), roughly 1.7 trips per hour, and buses bunch about 1% of the time."
   },
   {
     "document_id": "35_SERVICE",
@@ -3196,12 +3059,6 @@
     "doc_type": "service",
     "source": "NetMob mobility GPS data",
     "content": "Route 41JB service level: a bus about every 21 minutes (median headway), roughly 2.5 trips per hour, and buses bunch about 4% of the time."
-  },
-  {
-    "document_id": "42S_SERVICE",
-    "doc_type": "service",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 42S service level: a bus about every 27 minutes (median headway), roughly 2.4 trips per hour, and buses bunch about 16% of the time."
   },
   {
     "document_id": "42T_SERVICE",
@@ -3354,12 +3211,6 @@
     "content": "Route 61 service level: a bus about every 12 minutes (median headway), roughly 3.9 trips per hour, and buses bunch about 10% of the time."
   },
   {
-    "document_id": "67.0_SERVICE",
-    "doc_type": "service",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 67.0 service level: a bus about every 67 minutes (median headway), roughly 1.5 trips per hour, and buses bunch about 14% of the time."
-  },
-  {
     "document_id": "15_0_HW",
     "doc_type": "service_direction",
     "source": "NetMob mobility GPS data",
@@ -3394,30 +3245,6 @@
     "doc_type": "service_direction",
     "source": "NetMob mobility GPS data",
     "content": "Route 22 direction 1: median headway about 45 minutes between buses."
-  },
-  {
-    "document_id": "24_0_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 24 direction 0: median headway about 44 minutes between buses."
-  },
-  {
-    "document_id": "24_1_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 24 direction 1: median headway about 34 minutes between buses."
-  },
-  {
-    "document_id": "26_0_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 26 direction 0: median headway about 42 minutes between buses."
-  },
-  {
-    "document_id": "26_1_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 26 direction 1: median headway about 35 minutes between buses."
   },
   {
     "document_id": "26A_0_HW",
@@ -3478,12 +3305,6 @@
     "doc_type": "service_direction",
     "source": "NetMob mobility GPS data",
     "content": "Route 34A direction 1: median headway about 23 minutes between buses."
-  },
-  {
-    "document_id": "34B_0_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 34B direction 0: median headway about 34 minutes between buses."
   },
   {
     "document_id": "35_0_HW",
@@ -3580,18 +3401,6 @@
     "doc_type": "service_direction",
     "source": "NetMob mobility GPS data",
     "content": "Route 41JB direction 1: median headway about 81 minutes between buses."
-  },
-  {
-    "document_id": "42S_0_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 42S direction 0: median headway about 24 minutes between buses."
-  },
-  {
-    "document_id": "42S_1_HW",
-    "doc_type": "service_direction",
-    "source": "NetMob mobility GPS data",
-    "content": "Route 42S direction 1: median headway about 51 minutes between buses."
   },
   {
     "document_id": "42T_0_HW",
