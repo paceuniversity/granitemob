@@ -4,7 +4,16 @@
 
 This work was realized for the **NetMob 2026 challenge**. NetMob is the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems. In the 2026 challenge, participants were invited to explore datasets that provide a comprehensive view of the urban mobility ecosystem in the city of Niterói, Brazil, and contribute original findings on topics such as real-time vehicle tracking, bus stop arrival prediction, social-aware trip analysis, and more.
 
-<!-- TODO Christelle: add photos of buses from Niterói here -->
+<p align="center">
+  <img src="application/assets/niteroi_bus_1.jpg" alt="Bus in Niterói" height="240">
+  <img src="application/assets/niteroi_bus_2.jpg" alt="Bus in Niterói" height="240">
+  <img src="application/assets/niteroi_bus_3.jpg" alt="Bus in Niterói" height="240">
+</p>
+<p align="center">
+  <img src="application/assets/niteroi_bus_4.jpg" alt="Bus in Niterói" height="240">
+  <img src="application/assets/niteroi_bus_5.jpg" alt="Bus in Niterói" height="240">
+  <img src="application/assets/niteroi_bus_6.jpg" alt="Bus in Niterói" height="240">
+</p>
 
 ## Contents
 
@@ -86,6 +95,7 @@ granitemob/
     ├── app.py                      Streamlit prototype
     ├── assets/                     images used in this README
     │   ├── netmob.png
+    │   ├── niteroi_bus_1.jpg ... niteroi_bus_6.jpg
     │   ├── poster.png
     │   └── system_architecture.png
     ├── models/                     trained models
