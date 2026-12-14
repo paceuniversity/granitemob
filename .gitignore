@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data
+data/
+
+# Lightning Logs
+lightning_logs/
+
+# Requirements
+requirements.txt
+
+# Streamlit
+application/.streamlit/
