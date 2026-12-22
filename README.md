@@ -2,7 +2,7 @@
 
 <img src="application/assets/netmob.png" alt="NetMob 2026" width="160">
 
-This work was realized for the **NetMob 2026 challenge**. NetMob is the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems. In the 2026 challenge, participants were invited to explore datasets that provide a comprehensive view of the urban mobility ecosystem in the city of Niterói, Brazil, and contribute original findings on topics such as real-time vehicle tracking, bus stop arrival prediction, social-aware trip analysis, and more.
+This work was realized for the [**NetMob 2026 Data Challenge**](https://www.netmob.org/www26/datachallenge.html). [Netmob](https://www.netmob.org) is the primary conference on the use of mobile phone datasets to analyze social, urban, societal, and industrial problems. In the 2026 challenge, participants were invited to explore datasets that provide a comprehensive view of the urban mobility ecosystem in the city of Niterói, Brazil. Topics included bus arrival prediction, public transportation demand forecasting, passenger travel patterns, social-aware trip analysis, bus network coverage and accessibility, spatial and socioeconomic disparities in transportation services and access to essential services.
 
 <p align="center">
   <img src="application/assets/niteroi_bus_1.jpg" alt="Bus in Niterói" height="240">
@@ -35,13 +35,13 @@ GraniteMob is a lightweight, multi-model Artificial Intelligence (AI) framework 
 
 - a **time-series transformer** (Temporal Fusion Transformer) for route-level passenger demand forecasting,
 - a **machine learning classifier** (XGBoost) for service frequency detection, and
-- a **Retrieval-Augmented Generation (RAG)** layer that works with the **IBM Granite** small language model (SLM) to provide insights that city planners can use to monitor bus traffic.
+- a **Retrieval-Augmented Generation (RAG)** layer that works with the **IBM Granite** small language model (SLM) to provide insights and monitor bus traffic.
 
-The first prototype (`application/app.py`) was built with Streamlit. The online version is a website plus a model service, both hosted on Hugging Face Spaces (see [Artifacts](#artifacts)).
+<!-- The first prototype (`application/app.py`) was built with Streamlit. The online version is a website plus a model service, both hosted on Hugging Face Spaces (see [Artifacts](#artifacts)). -->
 
 ## Research questions
 
-The emergence of urban foundation models and small language models (SLMs) provides new opportunities to combine predictive analytics with natural language reasoning, enabling more explainable and interactive mobility analysis.
+The emergence of urban foundation models and small language models (SLMs) provides new opportunities to combine predictive analytics with natural language processing, enabling more explainable and interactive mobility analysis.
 
 1. How can we use multi-source urban datasets (GPS telemetry, ticketing transactions, and social infrastructure information) to accurately predict route-specific passenger demand and ridership fluctuations in Niterói?
 2. How can we build machine learning models to precisely categorize routes as high-frequency or low-frequency in a given time frame in Niterói?
@@ -49,16 +49,16 @@ The emergence of urban foundation models and small language models (SLMs) provid
 
 ## Datasets
 
-- **General datasets:** available from the official NetMob 2026 repository, https://github.com/lprm-ufes/Netmob2026.
+- **General datasets:** Datasets were provided to be used exclusively for and during the challenge only. More information is available from the official [NetMob 2026 repository](https://github.com/lprm-ufes/Netmob2026).
 - **Mobility data (GPS telemetry):** real-time GPS positions of public buses in Niterói, RJ, following the GTFS (General Transit Feed Specification) standard, extended with real-time positional attributes.
 - **Ticket data:** passenger transaction records from the Niterói public bus system. Each record is a single boarding event.
 - **Knowledge base:** Niterói's Sustainable Urban Mobility Plan (PMUS 2020-2030), used by the RAG layer.
 
-The challenge data is not stored in this repository (`data/` is in `.gitignore`).
+The challenge data is not stored in this repository (`data/` is in `.gitignore`) as requested by the challenge.
 
 ## Architecture
 
-The system combines the datasets, a machine learning layer, a knowledge base, and a user interface connected to the RAG layer and the models. The data is preprocessed and features are engineered (for example, distance from universities). The trained models send their outputs to the interface, together with insights from the RAG layer.
+GraniteMob combines the datasets, a machine learning layer, a knowledge base, and a user interface connected to the RAG layer and the models. The data is preprocessed and features are engineered (for example, distance from universities). The trained models send their outputs to the interface, together with insights from the RAG layer.
 
 <figure>
   <img src="application/assets/system_architecture.png" alt="System architecture">
@@ -68,7 +68,7 @@ The system combines the datasets, a machine learning layer, a knowledge base, an
 - **Analytics and ML model layer:** a regression model for passenger demand forecasting and a classification model for low or high service frequency at a given future time and place. Given the size and temporal characteristics of the dataset, a time-series transformer was selected for demand forecasting because it captures long-range temporal dependencies and complex multivariate relationships while generalizing well.
 - **Knowledge base:** a central store of the integrated transportation data together with the outputs of the machine learning models. When a user asks a question, the RAG component retrieves the most relevant transportation records, model predictions, and supporting evidence before passing them to IBM Granite. Grounding the answer in retrieved context lets Granite give evidence-based explanations, recommendations, and planning insights instead of relying only on its internal knowledge.
 
-## Prompt samples
+## Prompt samples for the SML
 
 **Forecasting** (route, day of week, and time selected)
 - What is the demand of this route?
@@ -80,8 +80,6 @@ The system combines the datasets, a machine learning layer, a knowledge base, an
 - How accessible is this route to students going to universities?
 
 ## Results
-
-<!-- TODO Jaiden: add the key numbers from the paper (forecast error, classifier accuracy) -->
 
 The results indicate that combining predictive outputs with route-level and transportation context moves beyond standalone forecasting toward interpretable mobility intelligence. GraniteMob provides an interactive interface with explainable insights on the frequency and demand of different routes.
 
