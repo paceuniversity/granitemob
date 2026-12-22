@@ -146,7 +146,7 @@ Seidenberg School of Computer Science and Information Systems, Pace University, 
 
 ## Credit
 
-We thank IBM for providing GPUs through Heidi AI, and the Seidenberg Summer Undergraduate Research Initiative and the CRA UR2PHD program for their financial and structural support of this research.
+We thank Adaptive Computing and IBM for providing GPUs through Heidi AI, and the Seidenberg Summer Undergraduate Research Initiative and the CRA UR2PHD program for their financial and structural support of this research.
 
 ## References
 
